@@ -138,6 +138,7 @@ module aptosino::mines {
         );
     }
 
+    #[randomness]
     /// Creates and verifies the mines board and pays out the player accordingly
     /// * player: the signer of the player account
     /// * mines_board: the mines board

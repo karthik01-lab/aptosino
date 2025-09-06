@@ -37,11 +37,13 @@ module aptosino::card {
         Card { rank, suit }
     }
     
+    #[lint::allow_unsafe_randomness]
     /// creates a random card
     public fun create_random_card(): Card {
         create(randomness::u8_range(MIN_RANK, MAX_RANK + 1), randomness::u8_range(MIN_SUIT, MAX_SUIT + 1))
     }
     
+    #[lint::allow_unsafe_randomness]
     /// creates n random cards
     /// * n - the number of cards to create
     public fun create_random_cards(n: u32): vector<Card> {

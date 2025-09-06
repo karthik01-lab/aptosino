@@ -84,6 +84,7 @@ module aptosino::blackjack {
         house::approve_game(admin, fee_bps, BlackjackGame {});
     }
     
+    #[lint::allow_unsafe_randomness]
     /// Creates an instance of a blackjack hand
     /// * player: the player signer
     /// * bet_amount: the amount to bet
@@ -96,6 +97,7 @@ module aptosino::blackjack {
         );
     }
 
+    #[randomness]
     /// Hits the player's hand
     /// * player: the player signer
     /// * blackjack_hand_obj: the blackjack hand object
@@ -103,6 +105,7 @@ module aptosino::blackjack {
         hit_impl(get_player_hand(signer::address_of(player)), deal_card());
     }
 
+    #[randomness]
     /// Stands the player's hand
     /// * player: the player signer
     /// * blackjack_hand_obj: the blackjack hand object

@@ -45,6 +45,7 @@ module aptosino::dice {
     
     // game functions
     
+    #[randomness]
     /// Rolls the dice and pays out the winnings to the player
     /// * player: the signer of the player account
     /// * bet_coins: the coins to bet

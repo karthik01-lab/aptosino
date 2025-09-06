@@ -56,6 +56,7 @@ module aptosino::roulette {
 
     // game functions
 
+    #[randomness]
     /// Spins the wheel and pays out the player
     /// * player: the signer of the player account
     /// * bet_amount_inputs: the amount to bet on each predicted outcome

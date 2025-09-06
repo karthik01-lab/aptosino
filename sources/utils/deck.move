@@ -33,6 +33,7 @@ module aptosino::deck {
         }
     }
     
+    #[lint::allow_unsafe_randomness]
     /// shuffles a deck using the randomness::permutation function
     /// * deck - a mutable reference to a deck
     public fun shuffle_deck(deck: &mut Deck) {
